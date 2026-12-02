@@ -29,7 +29,7 @@ Whiterose is a web-focused room centered around a fictional banking application,
 nmap -sV -sC <target-ip> -T4
 ```
 
-<img src="images/01-nmap-scan.png" width="700">
+(screenshots/Screenshot%202026-12-02%20113403.png)
 
 Results:
 - **22/tcp** — OpenSSH 7.6p1 (Ubuntu)
